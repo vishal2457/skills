@@ -1,0 +1,4 @@
+interface:
+  display_name: "Block Discovery Agent"
+  short_description: "Discover code blocks and prepare issue metadata."
+  default_prompt: "Use $block-discovery-agent to find reusable blocks in this repo and produce Linear-ready block metadata."
